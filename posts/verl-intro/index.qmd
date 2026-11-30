@@ -5,6 +5,8 @@ author:
   affiliation: "ByteDance Seed"
   email: tongyuxuan.361@bytedance.com
 date: "2025-06-30"
+categories:
+  - Slides
 format:
   revealjs:
     logo: ./assets/logo-bytedance-seed.png

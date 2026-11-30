@@ -2,6 +2,9 @@
 title: "verl Tutorial"
 author:
   name: "Yuxuan Tong"
+date: "2025-04-22"
+categories:
+  - Slides
 format:
   revealjs:
     smaller: true

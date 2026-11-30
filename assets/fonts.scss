@@ -1,0 +1,30 @@
+/*-- scss:defaults --*/
+
+// Silvia's site self-hosts Petrona (headings) and Red Hat Text (body);
+// load the same families from Google Fonts instead of vendoring font files.
+@import url("https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,400;0,500;0,600;1,400&family=Red+Hat+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap");
+
+// Red Hat Text / Petrona have no CJK glyphs, so Chinese text falls back to
+// the listed system CJK fonts before the generic families.
+// stylelint-disable-next-line value-keyword-case
+$font-family-sans-serif: "Red Hat Text", "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+$headings-font-family: "Petrona", "Songti SC", "Noto Serif CJK SC", serif;
+$headings-font-weight: 500;
+// "Dank Mono" is a paid font; visitors without it get the system monospace stack.
+$font-family-monospace: "Dank Mono", SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+// Typography scale modeled on https://thinkingmachines.ai/blog/ (16px root,
+// 17px / 1.6 prose, restrained 30px article title, and compact section headings
+// mapped to Quarto's h1/h2/h3 body levels).
+$font-size-root: 16px;
+$font-size-base: 1.0625rem; // 17px
+$line-height-base: 1.6;
+$h1-font-size: 1.45rem;     // ~23.2px (top-level article section)
+$h2-font-size: 1.25rem;     // 20px (subsection)
+$h3-font-size: 1.08rem;     // ~17.3px (sub-subsection)
+$h4-font-size: 1rem;        // 16px
+$h5-font-size: 0.9375rem;   // 15px
+$blockquote-font-size: $font-size-base;
+$toc-font-size: 0.875rem;   // 14px
+$code-font-size: 0.88em;
+$code-block-font-size: 0.82rem; // ~13.1px

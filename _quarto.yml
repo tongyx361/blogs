@@ -3,24 +3,39 @@ project:
 
 website:
   site-url: https://tongyx361.github.io/blogs
-  title: "Shawn/Yuxuan Tong 童雨轩"
+  title: "Yuxuan Tong 童雨轩"
+  favicon: assets/favicon.svg
   navbar:
     right:
-      - icon: person
-        href: https://tongyx361.github.io
+      - text: About
+        href: https://tongyx361.github.io/
+      - text: Publications
+        href: https://tongyx361.github.io/publications/
+      - text: "Blogs & Talks"
+        href: index.qmd
       - icon: twitter-x
         href: https://x.com/tongyx361
       - icon: github
         href: https://github.com/tongyx361
 format:
   html: 
+    # Style adapted from https://silviacanelon.com (https://github.com/spcanelon/silvia):
+    # cosmo + custom SCSS layers. Later layers' defaults take precedence, so the
+    # palette/font files can supply the $spc-* variables used by theme-*.scss.
     theme: # https://quarto.org/docs/output-formats/html-themes.html
       light:
-        - latera
-        - brand
+        - cosmo
+        - assets/theme-light.scss
+        - assets/theme-rules.scss
+        - assets/colors-light.scss
+        - assets/fonts.scss
       dark:
-        - darkly
-        - brand
+        - cosmo
+        - assets/theme-dark.scss
+        - assets/theme-rules.scss
+        - assets/colors-dark.scss
+        - assets/fonts.scss
+    highlight-style: a11y
     css: styles.css
 execute:
   freeze: auto

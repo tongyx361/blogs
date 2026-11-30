@@ -1,0 +1,374 @@
+/*-- scss:defaults --*/
+
+// `title-block-banner: true` banners: white text on the navy that Silvia's
+// `.featured-image` overlay uses. Without this Quarto falls back to $navbar-fg
+// (orange) for the banner text.
+$title-banner-color: white;
+$title-banner-bg: rgb(0, 38, 66);
+
+/*-- scss:rules --*/
+
+// Rules shared by the light and dark themes, adapted from Silvia Canelón's
+// `assets/silvia-theme-{light,dark}.scss` (https://github.com/spcanelon/silvia).
+// Variables used here ($secondary, $accent, ...) are defined per mode in
+// `theme-light.scss` / `theme-dark.scss`.
+
+// Code
+
+// code block
+div.sourceCode {
+  background-color: $code-block-bg;
+  border: 1px solid $code-block-border;
+}
+
+// inline code
+p code:not(.sourceCode),
+li code:not(.sourceCode),
+td code:not(.sourceCode) {
+  border: 1px solid $accent;
+}
+
+// Blockquotes
+.blockquote {
+  color: lighten($primary, 15%);
+  font-style: oblique;
+}
+
+// Footer social icons
+.nav-footer-center i {
+  color: $secondary !important;
+
+  &:hover {
+    color: $secondary-light !important;
+  }
+}
+
+// Pagination
+.page-link {
+  color: $primary;
+
+  &:hover {
+    color: white;
+    background-color: $primary;
+    border-color: $primary;
+  }
+}
+
+// Categories and descriptions on listing pages
+.listing-category {
+  color: $secondary !important;
+  border-color: $secondary !important;
+
+  &:hover {
+    background-color: $secondary;
+    color: white !important;
+  }
+}
+
+div.quarto-post .body h3.listing-title,
+div.quarto-post .body .listing-title.h3 {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+div.quarto-post .body .listing-subtitle {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+div.quarto-post .body .listing-description,
+div.quarto-post .body .description {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+div.quarto-post .metadata {
+  flex: 0 0 24%;
+  font-size: 0.875rem;
+}
+
+div.quarto-post .listing-categories .listing-category {
+  font-size: 0.65rem;
+  padding: 0.12rem 0.45rem;
+  letter-spacing: 0.03em;
+}
+
+// Keep post banner tags and listing sidebar categories compact and understated
+.quarto-title .quarto-categories .quarto-category {
+  font-size: 0.68rem;
+  padding: 0.14rem 0.48rem;
+  letter-spacing: 0.04em;
+}
+
+.quarto-listing-category {
+  font-size: 0.875rem;
+}
+
+// Talks & Slides section on /blogs/ index (mirrors Quarto's .quarto-post flexbox columns)
+.talk-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.talk-row {
+  display: flex;
+  gap: 2em;
+  padding-bottom: 1em;
+  margin-bottom: 1.5em;
+  border-bottom: 1px solid $gray-200;
+}
+
+.talk-meta {
+  flex: 0 0 24%;
+  margin-top: 0.2em;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: $body-secondary;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      color: $secondary;
+      text-decoration: underline;
+    }
+  }
+}
+
+.talk-body {
+  flex: 1 1 45%;
+}
+
+.talk-title {
+  font-family: $headings-font-family;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.4;
+
+  a {
+    color: $body-color;
+    text-decoration: none;
+
+    &:hover {
+      color: $secondary;
+    }
+  }
+}
+
+.talk-desc {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: $body-secondary;
+  margin-top: 0.2rem;
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+
+    &:hover {
+      color: $secondary;
+    }
+  }
+}
+
+// Unified resource link bar shared across Publications, Blogs, and Talks
+.resource-links,
+.talk-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  row-gap: 4px;
+  font-size: 0.84rem;
+  color: $body-secondary;
+
+  > a,
+  > button {
+    color: $body-secondary;
+    text-decoration: none;
+    transition: color 0.12s ease;
+
+    &:hover {
+      color: $secondary;
+      text-decoration: none;
+    }
+  }
+
+  > :not(:last-child)::after {
+    content: "/";
+    display: inline-block;
+    margin: 0 0.48rem;
+    color: $body-secondary;
+    opacity: 0.45;
+    font-weight: 400;
+    text-decoration: none;
+    pointer-events: none;
+    user-select: none;
+  }
+}
+
+.talk-links {
+  margin-top: 0.35rem;
+}
+
+@media screen and (max-width: 767.98px) {
+  .talk-row {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .talk-meta {
+    flex: auto;
+  }
+}
+
+// Navbar: transparent, calm typography aligned with the homepage header
+.navbar {
+  background: transparent;
+}
+
+.navbar-title {
+  font-family: $headings-font-family;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: $body-color;
+  text-transform: none;
+  letter-spacing: -0.01em;
+
+  &:hover {
+    color: $secondary;
+  }
+}
+
+.navbar-nav .nav-link {
+  font-size: 0.9375rem;
+  color: $body-secondary !important;
+  text-transform: none;
+  letter-spacing: normal;
+  margin: 0px 10px;
+  padding: 2px 2px !important;
+  transition: color 0.12s ease;
+
+  &:hover,
+  &.active {
+    color: $secondary !important;
+  }
+}
+
+// Footer links
+.nav-footer a {
+  color: $secondary;
+
+  &:hover {
+    color: $secondary-light;
+  }
+}
+
+.nav-footer .nav-link {
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.card-img {
+  border-radius: 4px 4px 0px 0px;
+}
+
+// The navbar scrolls away with the page instead of staying pinned
+// (also keeps it centered on mobile).
+.fixed-top {
+  position: absolute;
+}
+
+.aa-DetachedOverlay {
+  position: absolute;
+}
+
+// Links in listing / page descriptions
+.description a {
+  text-decoration: underline !important;
+
+  &:hover {
+    text-decoration: none !important;
+  }
+}
+
+// Title block
+.title {
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.subtitle {
+  font-size: 1.0625rem;
+  line-height: 1.45;
+
+  // links within subtitles sit on the dark banner
+  a {
+    color: white;
+    text-decoration: underline !important;
+
+    &:hover {
+      text-decoration: none !important;
+    }
+  }
+}
+
+// Editorial spacing for long-form article prose and section headings
+#quarto-document-content {
+  p {
+    margin-bottom: 1.2rem;
+  }
+
+  h1, .h1 {
+    font-weight: 600;
+    line-height: 1.35;
+    margin-top: 2.2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h2, .h2 {
+    font-weight: 500;
+    line-height: 1.35;
+    margin-top: 1.8rem;
+    margin-bottom: 0.65rem;
+  }
+
+  h3, .h3 {
+    font-weight: 600;
+    line-height: 1.4;
+    margin-top: 1.4rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+// Mobile: stack footer sections and center them
+@media screen and (max-width: 991.98px) {
+  .nav-footer {
+    flex-direction: row;
+  }
+
+  .nav-footer-center {
+    order: 1 !important;
+    flex-basis: 100%;
+    margin: 0 0 -1.2em 0;
+  }
+
+  .nav-footer-right {
+    order: 2 !important;
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  .nav-footer-left {
+    order: 3 !important;
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  .navbar .quarto-navbar-tools {
+    text-align: left;
+  }
+}

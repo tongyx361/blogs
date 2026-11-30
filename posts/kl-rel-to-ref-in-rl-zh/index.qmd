@@ -34,8 +34,8 @@ comments: # c.f. https://thedatasavvycorner.com/blogs/17-quarto-comments
 # language
 toc-title: 目录
 categories:
-    - Chinese 中文
-    - Technical 技术
+  - RL
+  - 中文
 ---
 
 # 引言：GRPO 公式的“错误”{#sec-grpo-kl-misunderstanding}

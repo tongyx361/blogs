@@ -1,15 +1,14 @@
 ---
 # title
-title: '[WIP] Partial Rollout vs Consistent Rollout in LLM RL'
+title: 'Partial Rollout vs Consistent Rollout in LLM RL'
 date: "2026-01-07"
-date-modified: last-modified
-author: 
+# Update manually on major content revisions (avoid `last-modified` so minor formatting edits don't bump it)
+date-modified: "2026-03-09"
+author:
   - name: "Yuxuan Tong"
     email: "tongyuxuan361@gmail.com"
-  - name: "Yingru Li"
-  - name: "Guangming Sheng"
 copyright:
-  holder: "Yuxuan Tong, Yingru Li, Guangming Sheng"
+  holder: "Yuxuan Tong"
   year: 2026
 keywords:
   - Partial Rollout
@@ -38,8 +37,9 @@ comments: # c.f. https://thedatasavvycorner.com/blogs/17-quarto-comments
 # language
 toc-title: Table of Contents
 categories:
-    - English 英文
-    - Technical 技术
+  - RL
+  - Systems
+  - WIP
 language:
   title-block-modified: "Last Modified"
 # redirect
@@ -396,7 +396,7 @@ In @eq-is-single-sample-avg, we use the simple uniform weight $\frac{1}{N}$. Act
 
 # Acknowledgments {.appendix .unnumbered}
 
-Thanks to Wang Zhang for helpful discussions.
+Thanks to Yingru Li, Guangming Sheng, and Wang Zhang for helpful discussions.
 
 # Citation {.appendix .unnumbered}
 
@@ -404,7 +404,7 @@ BibTeX:
 
 ```BibTeX
 @article{tong2026partialvsconsistent,
-  author = {Yuxuan Tong and Yingru Li and Guangming Sheng},
+  author = {Yuxuan Tong},
   title = {{Partial Rollout vs Consistent Rollout in LLM RL}},
   journal = {Blog},
   date = {2026-01-07},
@@ -412,4 +412,3 @@ BibTeX:
   language = {English},
 }
 ```
-

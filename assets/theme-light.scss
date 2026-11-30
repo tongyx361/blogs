@@ -1,0 +1,86 @@
+/*-- scss:defaults --*/
+
+// Light theme adapted from Silvia Canelón's `assets/silvia-theme-light.scss`
+// (https://github.com/spcanelon/silvia). $spc-* colors come from `colors-light.scss`.
+// Quarto variables: https://github.com/quarto-dev/quarto-cli/blob/main/src/resources/formats/html/bootstrap/_bootstrap-variables.scss
+
+// Colors: Quarto variables
+$primary: $spc-primary-light;
+$secondary: $spc-secondary;
+// Colors: custom variables
+$primary-dark: $spc-primary;
+$secondary-light: $spc-secondary-light;
+$accent: $spc-accent;
+$accent-light: $spc-accent-light;
+$accent-dark: $spc-accent-dark;
+
+// Body
+$body-color: $primary-dark;
+$body-bg: $spc-bg-0;
+$body-secondary: #6C757D;
+
+// Links
+$link-color: $secondary;
+$link-decoration: underline;
+$link-hover-color: $secondary-light;
+$link-hover-decoration: none;
+
+// Tables
+$table-border-color: $primary;
+$table-caption-color: $body-secondary;
+$table-group-separator-color: lighten($primary, 25%);
+$table-group-separator-color-lighter: lighten($primary, 50%);
+
+// Code blocks
+$code-block-bg: white;
+$code-block-border: #ebebeb;
+
+// Inline code
+$code-color: $primary-dark;
+$code-bg: $accent-light;
+
+// Table of contents
+$toc-color: $link-color;
+$toc-active-border: $toc-color;
+$toc-inactive-border: lighten($toc-color, 50%);
+
+// Navbar icons / footer text
+$navbar-fg: $secondary;
+$footer-fg: $primary;
+
+// Miscellaneous (workarounds)
+$gray-200: lighten($primary, 60%);
+
+/*-- scss:rules --*/
+
+// code with filename
+.code-with-filename .code-with-filename-file {
+  color: $code-color;
+  background-color: $code-bg;
+  border: 1px solid $code-block-border;
+  border-bottom: none;
+
+  pre {
+    background-color: $code-bg;
+  }
+}
+
+// Categories in post title blocks
+.quarto-category {
+  background-color: $primary;
+  color: white;
+  border-color: $primary;
+
+  &:hover {
+    background-color: white;
+    color: $primary;
+  }
+}
+
+// Listing cards
+.card {
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.1);
+}

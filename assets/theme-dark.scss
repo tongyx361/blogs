@@ -1,0 +1,96 @@
+/*-- scss:defaults --*/
+
+// Dark theme adapted from Silvia Canelón's `assets/silvia-theme-dark.scss`
+// (https://github.com/spcanelon/silvia). $spc-* colors come from `colors-dark.scss`.
+
+// Colors: Quarto variables
+$primary: $spc-primary-light;
+$secondary: $spc-secondary-light;
+// Colors: custom variables
+$primary-dark: $spc-primary;
+$secondary-light: $spc-secondary;
+$accent: $spc-accent;
+$accent-light: $spc-accent-light;
+$accent-dark: $spc-accent-dark;
+
+// Body
+$body-color: $primary-dark;
+$body-bg: $spc-bg-0;
+$body-secondary: #9DA3AA;
+
+// Links
+$link-color: $secondary;
+$link-decoration: underline;
+$link-hover-color: $secondary-light;
+$link-hover-decoration: none;
+
+// Tables
+$table-border-color: $primary;
+$table-caption-color: $body-secondary;
+$table-group-separator-color: lighten($primary, 25%);
+$table-group-separator-color-lighter: lighten($primary, 50%);
+
+// Code blocks
+$code-block-bg: $spc-bg-1;
+$code-block-border: $body-bg;
+
+// Inline code
+$code-color: $body-bg;
+$code-bg: $accent;
+
+// Table of contents
+$toc-color: $link-color;
+$toc-active-border: $toc-color;
+$toc-inactive-border: lighten($toc-color, 50%);
+
+// Navbar icons / footer text
+$navbar-fg: $secondary;
+$footer-fg: $primary;
+
+// Miscellaneous (workarounds)
+$gray-200: lighten($primary, 60%);
+$gray-700: lighten($primary, 60%);
+
+/*-- scss:rules --*/
+
+// code with filename
+.code-with-filename .code-with-filename-file {
+  color: $code-color;
+  background-color: $code-bg !important;
+  border: 1px solid $code-block-border;
+  border-bottom: none;
+
+  pre {
+    background-color: $code-bg !important;
+  }
+}
+
+// code output
+pre code {
+  color: $primary;
+}
+
+// Categories in post title blocks
+.quarto-category {
+  background-color: $body-bg;
+  color: $primary;
+  border-color: $primary;
+
+  &:hover {
+    background-color: $primary;
+    color: $body-bg;
+  }
+}
+
+// Listing cards
+.card {
+  background: $spc-bg-1 !important;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 1px 1px 10px $spc-bg-00 !important;
+}
+
+// details/summaries
+details > summary {
+  color: $body-secondary;
+}

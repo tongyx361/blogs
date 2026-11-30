@@ -1,15 +1,60 @@
 ---
-title: "Blogs 博客"
+title: "Blogs & Talks"
 listing:
-  contents: posts
-  sort: "date desc"
-  type: default
-  categories: true
-  feed: true
-  sort-ui: true
-  filter-ui: true
+  - id: posts
+    contents: posts
+    exclude:
+      categories: Slides
+    sort: "date desc"
+    type: default
+    fields: [date, title, subtitle, categories, reading-time]
+    categories: true
+    feed: true
+    sort-ui: false
+    filter-ui: false
 page-layout: full
 title-block-banner: true
 ---
 
+## Blogs
 
+::: {#posts}
+:::
+
+## Talks
+
+```{=html}
+<div class="talk-list">
+  <div class="talk-row">
+    <div class="talk-meta">
+      <div>May 19, 2025</div>
+      <div><a href="https://hcqnc.xetlk.com/sl/3vACOK" target="_blank" rel="noopener">青稞社区 (Qingke AI)</a></div>
+    </div>
+    <div class="talk-body">
+      <div class="talk-title"><a href="posts/verl-tutorial/index.html">verl 源码解读与 HybridFlow 编程范式讲解</a></div>
+      <div class="talk-desc">Code walkthrough of <a href="https://github.com/volcengine/verl" target="_blank" rel="noopener">verl</a> and the <a href="https://arxiv.org/abs/2409.19256v2" target="_blank" rel="noopener">HybridFlow</a> programming paradigm.</div>
+      <div class="talk-links resource-links">
+        <a href="posts/verl-tutorial/index.html">Slides</a>
+        <a href="https://youtu.be/3nM532iNf2Y?list=PL0etcga8W9k1Q6RoVQTRtQyxdofg5RU_D" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.bilibili.com/video/BV1Cs7WzNEDX" target="_blank" rel="noopener">Bilibili</a>
+        <a href="https://hcqnc.xetlk.com/sl/3vACOK" target="_blank" rel="noopener">Replay (H5)</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="talk-row">
+    <div class="talk-meta">
+      <div>Apr 26, 2025</div>
+      <div><a href="https://iclr.cc/Expo/Conferences/2025/talk%20panel/37445" target="_blank" rel="noopener">ICLR 2025 Expo</a></div>
+    </div>
+    <div class="talk-body">
+      <div class="talk-title"><a href="posts/verl-intro/index.html">verl: Flexible and Efficient RL for LLMs</a></div>
+      <div class="talk-desc">Expo talk panel on large-scale LLM RL with <a href="https://github.com/volcengine/verl" target="_blank" rel="noopener">verl</a> (with Qiying Yu and Haibin Lin).</div>
+      <div class="talk-links resource-links">
+        <a href="posts/verl-intro/index.html">Slides</a>
+        <a href="https://iclr.cc/Expo/Conferences/2025/talk%20panel/37445" target="_blank" rel="noopener">ICLR Expo</a>
+      </div>
+    </div>
+  </div>
+</div>
+```
