@@ -2,9 +2,9 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/verl-tutorial/index.html",
       "/posts/pr-vs-cr/index.html",
       "/posts/verl-intro/index.html",
+      "/posts/verl-tutorial/index.html",
       "/posts/kl-rel-to-ref-in-rl-zh/index.html"
     ]
   }

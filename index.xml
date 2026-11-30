@@ -5,14 +5,14 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Shawn/Yuxuan Tong 童雨轩</title>
+<title>Yuxuan Tong 童雨轩</title>
 <link>https://tongyx361.github.io/blogs/</link>
 <atom:link href="https://tongyx361.github.io/blogs/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.8.27</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Wed, 07 Jan 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>[WIP] Partial Rollout vs Consistent Rollout in LLM RL</title>
+  <title>Partial Rollout vs Consistent Rollout in LLM RL</title>
   <dc:creator>Yuxuan Tong</dc:creator>
   <dc:creator>Yingru Li</dc:creator>
   <dc:creator>Guangming Sheng</dc:creator>
@@ -320,46 +320,47 @@ font-style: inherit;">language</span> = {English},</span>
 <!-- -->
 
 
-</div></section><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
+</div></section><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
 <div id="ref-espeholt2020seedrl" class="csl-entry">
-Espeholt, Lasse, Raphaël Marinier, Piotr Stanczyk, Ke Wang, and Marcin Michalski‎. 2020. <span>“SEED RL: Scalable and Efficient Deep-RL with Accelerated Central Inference.”</span> In <em>International Conference on Learning Representations</em>. <a href="https://openreview.net/forum?id=rkgvXlrKwH">https://openreview.net/forum?id=rkgvXlrKwH</a>.
+Espeholt, Lasse, Raphaël Marinier, Piotr Stanczyk, Ke Wang, and Marcin Michalski‎. 2020. <span>“SEED RL: Scalable and Efficient Deep-RL with Accelerated Central Inference.”</span> <em>International Conference on Learning Representations</em>. <a href="https://openreview.net/forum?id=rkgvXlrKwH">https://openreview.net/forum?id=rkgvXlrKwH</a>.
 </div>
 <div id="ref-espeholt2018impala" class="csl-entry">
-Espeholt, Lasse, Hubert Soyer, Remi Munos, Karen Simonyan, Vlad Mnih, Tom Ward, Yotam Doron, et al. 2018. <span>“<span>IMPALA</span>: Scalable Distributed Deep-<span>RL</span> with Importance Weighted Actor-Learner Architectures.”</span> In <em>Proceedings of the 35th International Conference on Machine Learning</em>, edited by Jennifer Dy and Andreas Krause, 80:1407–16. Proceedings of Machine Learning Research. PMLR. <a href="https://proceedings.mlr.press/v80/espeholt18a.html">https://proceedings.mlr.press/v80/espeholt18a.html</a>.
+Espeholt, Lasse, Hubert Soyer, Remi Munos, et al. 2018. <span>“<span>IMPALA</span>: Scalable Distributed Deep-<span>RL</span> with Importance Weighted Actor-Learner Architectures.”</span> In <em>Proceedings of the 35th International Conference on Machine Learning</em>, edited by Jennifer Dy and Andreas Krause, vol. 80. Proceedings of Machine Learning Research. PMLR. <a href="https://proceedings.mlr.press/v80/espeholt18a.html">https://proceedings.mlr.press/v80/espeholt18a.html</a>.
 </div>
 <div id="ref-fu2025areal" class="csl-entry">
-Fu, Wei, Jiaxuan Gao, Xujie Shen, Chen Zhu, Zhiyu Mei, Chuyi He, Shusheng Xu, et al. 2025. <span>“<span>AREAL</span>: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning.”</span> In <em>The Thirty-Ninth Annual Conference on Neural Information Processing Systems</em>. <a href="https://openreview.net/forum?id=X9diEuva9R">https://openreview.net/forum?id=X9diEuva9R</a>.
+Fu, Wei, Jiaxuan Gao, Xujie Shen, et al. 2025. <span>“<span>AREAL</span>: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning.”</span> <em>The Thirty-Ninth Annual Conference on Neural Information Processing Systems</em>. <a href="https://openreview.net/forum?id=X9diEuva9R">https://openreview.net/forum?id=X9diEuva9R</a>.
 </div>
 <div id="ref-hu2025openrlhf" class="csl-entry">
-Hu, Jian, Xibin Wu, Wei Shen, Jason Klein Liu, Weixun Wang, Songlin Jiang, Haoran Wang, et al. 2025. <span>“<span>O</span>pen<span>RLHF</span>: A Ray-Based Easy-to-Use, Scalable and High-Performance <span>RLHF</span> Framework.”</span> In <em>Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations</em>, edited by Ivan Habernal, Peter Schulam, and Jörg Tiedemann, 656–66. Suzhou, China: Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/2025.emnlp-demos.48">https://doi.org/10.18653/v1/2025.emnlp-demos.48</a>.
+Hu, Jian, Xibin Wu, Wei Shen, et al. 2025. <span>“<span>O</span>pen<span>RLHF</span>: A Ray-Based Easy-to-Use, Scalable and High-Performance <span>RLHF</span> Framework.”</span> In <em>Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations</em>, edited by Ivan Habernal, Peter Schulam, and Jörg Tiedemann. Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/2025.emnlp-demos.48">https://doi.org/10.18653/v1/2025.emnlp-demos.48</a>.
 </div>
 <div id="ref-kimi2025k15" class="csl-entry">
-Kimi Team, Angang Du, Bofei Gao, Bowei Xing, Changjiu Jiang, Cheng Chen, Cheng Li, et al. 2025. <span>“Kimi K1.5: Scaling Reinforcement Learning with LLMs.”</span> <a href="https://arxiv.org/abs/2501.12599">https://arxiv.org/abs/2501.12599</a>.
+Kimi Team, Angang Du, Bofei Gao, et al. 2025. <em>Kimi K1.5: Scaling Reinforcement Learning with LLMs</em>. <a href="https://arxiv.org/abs/2501.12599">https://arxiv.org/abs/2501.12599</a>.
 </div>
 <div id="ref-metelli2020pois" class="csl-entry">
 Metelli, Alberto Maria, Matteo Papini, Nico Montali, and Marcello Restelli. 2020. <span>“Importance Sampling Techniques for Policy Optimization.”</span> <em>Journal of Machine Learning Research</em> 21 (141): 1–75. <a href="http://jmlr.org/papers/v21/20-124.html">http://jmlr.org/papers/v21/20-124.html</a>.
 </div>
 <div id="ref-owen2013mcbook" class="csl-entry">
-Owen, Art B. 2013. <em>Monte Carlo Theory, Methods and Examples</em>. <a href="https://artowen.su.domains/mc/" class="uri">https://artowen.su.domains/mc/</a>.
+Owen, Art B. 2013. <em>Monte Carlo Theory, Methods and Examples</em>. <a href="https://artowen.su.domains/mc/" class="uri">Https://artowen.su.domains/mc/</a>.
 </div>
 <div id="ref-piché2025pipelinerl" class="csl-entry">
-Piché, Alexandre, Ehsan Kamalloo, Rafael Pardinas, Xiaoyin Chen, and Dzmitry Bahdanau. 2025. <span>“PipelineRL: Faster on-Policy Reinforcement Learning for Long Sequence Generation.”</span> <a href="https://arxiv.org/abs/2509.19128">https://arxiv.org/abs/2509.19128</a>.
+Piché, Alexandre, Ehsan Kamalloo, Rafael Pardinas, Xiaoyin Chen, and Dzmitry Bahdanau. 2025. <em>PipelineRL: Faster on-Policy Reinforcement Learning for Long Sequence Generation</em>. <a href="https://arxiv.org/abs/2509.19128">https://arxiv.org/abs/2509.19128</a>.
 </div>
 <div id="ref-shen2024nemoaligner" class="csl-entry">
-Shen, Gerald, Zhilin Wang, Olivier Delalleau, Jiaqi Zeng, Yi Dong, Daniel Egert, Shengyang Sun, et al. 2024. <span>“NeMo-Aligner: Scalable Toolkit for Efficient Model Alignment.”</span> In <em>First Conference on Language Modeling</em>. <a href="https://openreview.net/forum?id=yK2eGE8QVW">https://openreview.net/forum?id=yK2eGE8QVW</a>.
+Shen, Gerald, Zhilin Wang, Olivier Delalleau, et al. 2024. <span>“NeMo-Aligner: Scalable Toolkit for Efficient Model Alignment.”</span> <em>First Conference on Language Modeling</em>. <a href="https://openreview.net/forum?id=yK2eGE8QVW">https://openreview.net/forum?id=yK2eGE8QVW</a>.
 </div>
 <div id="ref-sheng2025laminar" class="csl-entry">
-Sheng, Guangming, Yuxuan Tong, Borui Wan, Wang Zhang, Chaobo Jia, Xibin Wu, Yuqi Wu, et al. 2025. <span>“Laminar: A Scalable Asynchronous RL Post-Training Framework.”</span> <a href="https://arxiv.org/abs/2510.12633">https://arxiv.org/abs/2510.12633</a>.
+Sheng, Guangming, Yuxuan Tong, Borui Wan, et al. 2025. <em>Laminar: A Scalable Asynchronous RL Post-Training Framework</em>. <a href="https://arxiv.org/abs/2510.12633">https://arxiv.org/abs/2510.12633</a>.
 </div>
 <div id="ref-sheng2025hybridflow" class="csl-entry">
-Sheng, Guangming, Chi Zhang, Zilingfeng Ye, Xibin Wu, Wang Zhang, Ru Zhang, Yanghua Peng, Haibin Lin, and Chuan Wu. 2025. <span>“HybridFlow: A Flexible and Efficient RLHF Framework.”</span> In <em>Proceedings of the Twentieth European Conference on Computer Systems</em>, 1279–97. EuroSys ’25. New York, NY, USA: Association for Computing Machinery. <a href="https://doi.org/10.1145/3689031.3696075">https://doi.org/10.1145/3689031.3696075</a>.
+Sheng, Guangming, Chi Zhang, Zilingfeng Ye, et al. 2025. <span>“HybridFlow: A Flexible and Efficient RLHF Framework.”</span> <em>Proceedings of the Twentieth European Conference on Computer Systems</em> (New York, NY, USA), EuroSys ’25, 1279–97. <a href="https://doi.org/10.1145/3689031.3696075">https://doi.org/10.1145/3689031.3696075</a>.
 </div>
 <div id="ref-yao2023dschat" class="csl-entry">
-Yao, Zhewei, Reza Yazdani Aminabadi, Olatunji Ruwase, Samyam Rajbhandari, Xiaoxia Wu, Ammar Ahmad Awan, Jeff Rasley, et al. 2023. <span>“DeepSpeed-Chat: Easy, Fast and Affordable RLHF Training of ChatGPT-Like Models at All Scales.”</span> <a href="https://arxiv.org/abs/2308.01320">https://arxiv.org/abs/2308.01320</a>.
+Yao, Zhewei, Reza Yazdani Aminabadi, Olatunji Ruwase, et al. 2023. <em>DeepSpeed-Chat: Easy, Fast and Affordable RLHF Training of ChatGPT-Like Models at All Scales</em>. <a href="https://arxiv.org/abs/2308.01320">https://arxiv.org/abs/2308.01320</a>.
 </div>
 </div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div> ]]></description>
   <category>English 英文</category>
   <category>Technical 技术</category>
+  <category>WIP</category>
   <guid>https://tongyx361.github.io/blogs/posts/pr-vs-cr/</guid>
   <pubDate>Wed, 07 Jan 2026 00:00:00 GMT</pubDate>
 </item>
@@ -370,6 +371,14 @@ Yao, Zhewei, Reza Yazdani Aminabadi, Olatunji Ruwase, Samyam Rajbhandari, Xiaoxi
   <description><![CDATA[ undefined ]]></description>
   <guid>https://tongyx361.github.io/blogs/posts/verl-intro/</guid>
   <pubDate>Mon, 30 Jun 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title></title>
+  <dc:creator>Yuxuan Tong</dc:creator>
+  <link>https://tongyx361.github.io/blogs/posts/verl-tutorial/</link>
+  <description><![CDATA[ undefined ]]></description>
+  <guid>https://tongyx361.github.io/blogs/posts/verl-tutorial/</guid>
+  <pubDate>Tue, 22 Apr 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>重新思考 RL 中的 KL 梯度优化</title>
@@ -384,7 +393,7 @@ Yao, Zhewei, Reza Yazdani Aminabadi, Olatunji Ruwase, Samyam Rajbhandari, Xiaoxi
 
 <section id="sec-grpo-kl-misunderstanding" class="level1" data-number="1">
 <h1 data-number="1"><span class="header-section-number">1</span> 引言：GRPO 公式的“错误”</h1>
-<p>GRPO <span class="citation" data-cites="shao2024deepseekmath">(Shao et al. 2024)</span> 的优化目标公式为：</p>
+<p>GRPO <span class="citation" data-cites="shao2024deepseekmath">(<span class="nocase">Shao et al.</span> 2024)</span> 的优化目标公式为：</p>
 <p><span id="eq-grpo-obj"><img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Baligned%7D%0A&amp;%20%5Cmathcal%7BJ%7D_%7B%5Ctext%7BGRPO%7D%7D(%5Ctheta)=%5Cmathbb%7BE%7D%5Cleft%5Bq%20%5Csim%20P(Q),%5Cleft%5C%7Bo_i%5Cright%5C%7D_%7Bi=1%7D%5EG%20%5Csim%20%5Cpi_%7B%5Ctheta_%7Bo%20l%20d%7D%7D(O%20%5Cmid%20q)%5Cright%5D%20%5C%5C%0A&amp;%20%5Cfrac%7B1%7D%7BG%7D%20%5Csum_%7Bi=1%7D%5EG%20%5Cfrac%7B1%7D%7B%5Cleft%7Co_i%5Cright%7C%7D%20%5Csum_%7Bt=1%7D%5E%7B%5Cleft%7Co_i%5Cright%7C%7D%5Cleft%5C%7B%5Cmin%20%5Cleft%5B%5Cfrac%7B%5Cpi_%5Ctheta%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%5Clt%20t%7D%5Cright)%7D%7B%5Cpi_%7B%5Ctheta_%7Bo%20l%20d%7D%7D%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%5Clt%20t%7D%5Cright)%7D%20%5Chat%7BA%7D_%7Bi,%20t%7D,%20%5Ctext%7Bclip%7D%5Cleft(%5Cfrac%7B%5Cpi_%5Ctheta%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%5Clt%20t%7D%5Cright)%7D%7B%5Cpi_%7B%5Ctheta_%7B%5Ctext%20%7Bold%20%7D%7D%7D%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%5Clt%20t%7D%5Cright)%7D,%201-%5Cvarepsilon,%201+%5Cvarepsilon%5Cright)%20%5Chat%7BA%7D_%7Bi,%20t%7D%5Cright%5D-%5Cbeta%20%5Cmathbb%7BD%7D_%7B%5Ctext%7BKL%7D%7D%5Cleft%5B%5Cpi_%5Ctheta%20%5C%7C%20%5Cpi_%7B%5Ctext%7Bref%7D%7D%5Cright%5D%5Cright%5C%7D%0A%5Cend%7Baligned%7D%0A%5Ctag%7B1%7D"></span></p>
 <p>其中</p>
 <p><span id="eq-grpo-obj-kl-term"><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathbb%7BD%7D_%7B%5Ctext%7BKL%7D%7D%5Cleft%5B%5Cpi_%5Ctheta%20%5C%7C%20%5Cpi_%7Br%20e%20f%7D%5Cright%5D=%5Cfrac%7B%5Cpi_%7Br%20e%20f%7D%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%3Ct%7D%5Cright)%7D%7B%5Cpi_%5Ctheta%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%3Ct%7D%5Cright)%7D-%5Clog%20%5Cfrac%7B%5Cpi_%7Br%20e%20f%7D%5Cleft(o_%7Bi,%20i%7D%20%5Cmid%20q,%20o_%7Bi,%20%5Calpha%7D%5Cright)%7D%7B%5Cpi_%5Ctheta%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%20e%20t%7D%5Cright)%7D-1%0A%5Ctag%7B2%7D"></span></p>
@@ -2315,7 +2324,7 @@ Tip
 </blockquote>
 <p><span id="eq-ppo-klpen"><img src="https://latex.codecogs.com/png.latex?%0AL%5E%7BK%20L%20P%20E%20N%7D(%5Ctheta)=%5Chat%7B%5Cmathbb%7BE%7D%7D_t%5Cleft%5B%5Cfrac%7B%5Cpi_%5Ctheta%5Cleft(%5Cmathbf%7By%7D_t%20%5Cmid%20%5Cmathbf%7Bx%7D_t%5Cright)%7D%7B%5Cpi_%7B%5Ctheta_%7B%5Ctext%20%7Bold%20%7D%7D%7D%5Cleft(%5Cmathbf%7By%7D_t%20%5Cmid%20%5Cmathbf%7Bx%7D_t%5Cright)%7D%20%5Chat%7BA%7D_t-%5Cbeta%20%5Cmathrm%7BKL%7D%5Cleft%5B%5Cpi_%7B%5Ctheta_%7B%5Ctext%20%7Bold%20%7D%7D%7D%5Cleft(%5Ccdot%20%5Cmid%20%5Cmathbf%7Bx%7D_t%5Cright),%20%5Cpi_%5Ctheta%5Cleft(%5Ccdot%20%5Cmid%20%5Cmathbf%7Bx%7D_t%5Cright)%5Cright%5D%5Cright%5D%0A%5Ctag%7B58%7D"></span></p>
 <blockquote class="blockquote">
-<p>GRPO <span class="citation" data-cites="shao2024deepseekmath">(Shao et al. 2024)</span></p>
+<p>GRPO <span class="citation" data-cites="shao2024deepseekmath">(<span class="nocase">Shao et al.</span> 2024)</span></p>
 </blockquote>
 <p><span id="eq-grpo"><img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Baligned%7D%0A&amp;%20%5Cmathcal%7BJ%7D_%7B%5Ctext%7BGRPO%7D%7D(%5Ctheta)=%5Cmathbb%7BE%7D%5Cleft%5Bq%20%5Csim%20P(Q),%5Cleft%5C%7Bo_i%5Cright%5C%7D_%7Bi=1%7D%5EG%20%5Csim%20%5Cpi_%7B%5Ctheta_%7Bo%20l%20d%7D%7D(O%20%5Cmid%20q)%5Cright%5D%20%5C%5C%0A&amp;%20%5Cfrac%7B1%7D%7BG%7D%20%5Csum_%7Bi=1%7D%5EG%20%5Cfrac%7B1%7D%7B%5Cleft%7Co_i%5Cright%7C%7D%20%5Csum_%7Bt=1%7D%5E%7B%5Cleft%7Co_i%5Cright%7C%7D%5Cleft%5C%7B%5Cmin%20%5Cleft%5B%5Cfrac%7B%5Cpi_%5Ctheta%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%5Clt%20t%7D%5Cright)%7D%7B%5Cpi_%7B%5Ctheta_%7Bo%20l%20d%7D%7D%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%5Clt%20t%7D%5Cright)%7D%20%5Chat%7BA%7D_%7Bi,%20t%7D,%20%5Ctext%7Bclip%7D%5Cleft(%5Cfrac%7B%5Cpi_%5Ctheta%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%5Clt%20t%7D%5Cright)%7D%7B%5Cpi_%7B%5Ctheta_%7B%5Ctext%20%7Bold%20%7D%7D%7D%5Cleft(o_%7Bi,%20t%7D%20%5Cmid%20q,%20o_%7Bi,%5Clt%20t%7D%5Cright)%7D,%201-%5Cvarepsilon,%201+%5Cvarepsilon%5Cright)%20%5Chat%7BA%7D_%7Bi,%20t%7D%5Cright%5D-%5Cbeta%20%5Cmathbb%7BD%7D_%7BK%20L%7D%5Cleft%5B%5Cpi_%5Ctheta%20%5Cmid%20%5Cpi_%7B%5Ctext%7Bref%7D%7D%5Cright%5D%5Cright%5C%7D%0A%5Cend%7Baligned%7D%0A%5Ctag%7B59%7D"></span></p>
 <p>这个问题本身的答案是非常简单的。</p>
@@ -2393,50 +2402,42 @@ font-style: inherit;">language</span> = {Chinese},</span>
 <!-- -->
 
 
-</div></section><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
+</div></section><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
 <div id="ref-hu2024openrlhf" class="csl-entry">
-Hu, Jian, Xibin Wu, Zilin Zhu, Xianyu, Weixun Wang, Dehao Zhang, and Yu Cao. 2024. <span>“OpenRLHF: An Easy-to-Use, Scalable and High-Performance RLHF Framework.”</span> <em>arXiv Preprint arXiv:2405.11143</em>.
+Hu, Jian, Xibin Wu, Zilin Zhu, et al. 2024. <span>“OpenRLHF: An Easy-to-Use, Scalable and High-Performance RLHF Framework.”</span> <em>arXiv Preprint arXiv:2405.11143</em>.
 </div>
 <div id="ref-jaques2019wayoffpolicy" class="csl-entry">
-Jaques, Natasha, Asma Ghandeharioun, Judy Hanwen Shen, Craig Ferguson, Agata Lapedriza, Noah Jones, Shixiang Gu, and Rosalind Picard. 2019. <span>“Way Off-Policy Batch Deep Reinforcement Learning of Implicit Human Preferences in Dialog.”</span> <a href="https://arxiv.org/abs/1907.00456">https://arxiv.org/abs/1907.00456</a>.
+Jaques, Natasha, Asma Ghandeharioun, Judy Hanwen Shen, et al. 2019. <em>Way Off-Policy Batch Deep Reinforcement Learning of Implicit Human Preferences in Dialog</em>. <a href="https://arxiv.org/abs/1907.00456">https://arxiv.org/abs/1907.00456</a>.
 </div>
 <div id="ref-ouyang2022instructgpt" class="csl-entry">
-Ouyang, Long, Jeffrey Wu, Xu Jiang, Diogo Almeida, Carroll Wainwright, Pamela Mishkin, Chong Zhang, et al. 2022. <span>“Training Language Models to Follow Instructions with Human Feedback.”</span> In <em>Advances in Neural Information Processing Systems</em>, edited by Alice H. Oh, Alekh Agarwal, Danielle Belgrave, and Kyunghyun Cho. <a href="https://openreview.net/forum?id=TG8KACxEON">https://openreview.net/forum?id=TG8KACxEON</a>.
+Ouyang, Long, Jeffrey Wu, Xu Jiang, et al. 2022. <span>“Training Language Models to Follow Instructions with Human Feedback.”</span> In <em>Advances in Neural Information Processing Systems</em>, edited by Alice H. Oh, Alekh Agarwal, Danielle Belgrave, and Kyunghyun Cho. <a href="https://openreview.net/forum?id=TG8KACxEON">https://openreview.net/forum?id=TG8KACxEON</a>.
 </div>
 <div id="ref-schulman2015trpo" class="csl-entry">
-Schulman, John, Sergey Levine, Pieter Abbeel, Michael Jordan, and Philipp Moritz. 2015. <span>“Trust Region Policy Optimization.”</span> In <em>International Conference on Machine Learning</em>, 1889–97. PMLR.
+Schulman, John, Sergey Levine, Pieter Abbeel, Michael Jordan, and Philipp Moritz. 2015. <span>“Trust Region Policy Optimization.”</span> <em>International Conference on Machine Learning</em>, 1889–97.
 </div>
 <div id="ref-schulman2018gae" class="csl-entry">
-Schulman, John, Philipp Moritz, Sergey Levine, Michael Jordan, and Pieter Abbeel. 2018. <span>“High-Dimensional Continuous Control Using Generalized Advantage Estimation.”</span> <a href="https://arxiv.org/abs/1506.02438">https://arxiv.org/abs/1506.02438</a>.
+Schulman, John, Philipp Moritz, Sergey Levine, Michael Jordan, and Pieter Abbeel. 2018. <em>High-Dimensional Continuous Control Using Generalized Advantage Estimation</em>. <a href="https://arxiv.org/abs/1506.02438">https://arxiv.org/abs/1506.02438</a>.
 </div>
 <div id="ref-schulman2017ppo" class="csl-entry">
 Schulman, John, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. 2017. <span>“Proximal Policy Optimization Algorithms.”</span> <em>arXiv Preprint arXiv:1707.06347</em>.
 </div>
 <div id="ref-shao2024deepseekmath" class="csl-entry">
-Shao, Zhihong, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, et al. 2024. <span>“DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.”</span> <em>arXiv Preprint arXiv:2402.03300</em>.
+<span class="nocase">Shao, Zhihong, Peiyi Wang, Qihao Zhu, et al.</span> 2024. <span>“DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.”</span> <em>arXiv Preprint arXiv:2402.03300</em>.
 </div>
 <div id="ref-sheng2024hybridflow" class="csl-entry">
-Sheng, Guangming, Chi Zhang, Zilingfeng Ye, Xibin Wu, Wang Zhang, Ru Zhang, Yanghua Peng, Haibin Lin, and Chuan Wu. 2024. <span>“HybridFlow: A Flexible and Efficient RLHF Framework.”</span> <em>arXiv Preprint arXiv: 2409.19256</em>.
+Sheng, Guangming, Chi Zhang, Zilingfeng Ye, et al. 2024. <span>“HybridFlow: A Flexible and Efficient RLHF Framework.”</span> <em>arXiv Preprint arXiv: 2409.19256</em>.
 </div>
 <div id="ref-stiennon2020summarize" class="csl-entry">
-Stiennon, Nisan, Long Ouyang, Jeffrey Wu, Daniel M. Ziegler, Ryan Lowe, Chelsea Voss, Alec Radford, Dario Amodei, and Paul F. Christiano. 2020. <span>“Learning to Summarize with Human Feedback.”</span> In <em>NeurIPS</em>. <a href="https://proceedings.neurips.cc/paper/2020/hash/1f89885d556929e98d3ef9b86448f951-Abstract.html">https://proceedings.neurips.cc/paper/2020/hash/1f89885d556929e98d3ef9b86448f951-Abstract.html</a>.
+Stiennon, Nisan, Long Ouyang, Jeffrey Wu, et al. 2020. <span>“Learning to Summarize with Human Feedback.”</span> <em>NeurIPS</em>. <a href="https://proceedings.neurips.cc/paper/2020/hash/1f89885d556929e98d3ef9b86448f951-Abstract.html">https://proceedings.neurips.cc/paper/2020/hash/1f89885d556929e98d3ef9b86448f951-Abstract.html</a>.
 </div>
 <div id="ref-zhao2025logregretkl" class="csl-entry">
-Zhao, Heyang, Chenlu Ye, Wei Xiong, Quanquan Gu, and Tong Zhang. 2025. <span>“Logarithmic Regret for Online KL-Regularized Reinforcement Learning.”</span> <a href="https://arxiv.org/abs/2502.07460">https://arxiv.org/abs/2502.07460</a>.
+Zhao, Heyang, Chenlu Ye, Wei Xiong, Quanquan Gu, and Tong Zhang. 2025. <em>Logarithmic Regret for Online KL-Regularized Reinforcement Learning</em>. <a href="https://arxiv.org/abs/2502.07460">https://arxiv.org/abs/2502.07460</a>.
 </div>
 </div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div> ]]></description>
   <category>Chinese 中文</category>
   <category>Technical 技术</category>
   <guid>https://tongyx361.github.io/blogs/posts/kl-rel-to-ref-in-rl-zh/</guid>
   <pubDate>Sun, 09 Mar 2025 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title></title>
-  <dc:creator>Yuxuan Tong</dc:creator>
-  <link>https://tongyx361.github.io/blogs/posts/verl-tutorial/</link>
-  <description><![CDATA[ undefined ]]></description>
-  <guid>https://tongyx361.github.io/blogs/posts/verl-tutorial/</guid>
-  <pubDate>Mon, 09 Mar 2026 13:41:33 GMT</pubDate>
 </item>
 </channel>
 </rss>
