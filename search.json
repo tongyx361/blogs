@@ -2,9 +2,23 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Blogs 博客",
+    "title": "Blogs & Talks",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nPartial Rollout vs Consistent Rollout in LLM RL\n\n\n\nEnglish 英文\n\nTechnical 技术\n\nWIP\n\n\n\n\nLarge Language Model (LLM) Reinforcement Learning (RL) systems nowadays usually achieve high rollout utilization by introducing off-policy data, which is typically used for Importance Sampling (IS).\nThree dominant rollout strategies have emerged: 1) Partial Rollout (PR), which, once a newer policy is available, aborts and resumes the trajectory with the latest policy, producing trajectories with mixed policy compositions, at the cost of (repeated) re-prefill; 2) Partial Rollout with Stale KV (PR-SKV), which is similar to PR but keeps the stale KV cache to avoid re-prefill, at the cost of introducing distribution shift; 3) Consistent Rollout (CR), which completes each trajectory with a single stale policy, avoiding re-prefill and distribution shift, at the cost of more off-policiness.\nThis post compares the three strategies from both algorithmic and system perspectives, drawing the following main conclusions: 1) The re-prefill overhead in PR scales cubically with the context length — the dot-product attention complexity scales quadratically and the re-prefill frequency scales linearly — making it prohibitive for long-context tasks. 2) As data for IS, both PR(-SKV) and CR can produce unbiased estimates, while their variance comparison is nuanced: PR(-SKV) can be less off-policy by always using the latest policy once available, but CR fits naturally into the Multiple Importance Sampling formulation and can exploit techniques like the balance heuristic to reduce variance.\nExperiments are still in progress.\n\n\n\n\n\n\nJan 7, 2026\n\n\nYuxuan Tong, Yingru Li, Guangming Sheng\n\n20 min\n\n\n\n\n\n\nverl: Flexible and Efficient RL for LLMs\n\n\n\n\n\n\n\n\n\n\nJun 30, 2025\n\n\nYuxuan Tong (童雨轩)\n\n12 min\n\n\n\n\n\n\nverl Tutorial\n\n\n\n\n\n\n\n\n\n\nApr 22, 2025\n\n\nYuxuan Tong\n\n6 min\n\n\n\n\n\n\n重新思考 RL 中的 KL 梯度优化\n\n\n修正 GRPO 公式与流行 LLM RL 框架\n\n\n\nChinese 中文\n\nTechnical 技术\n\n\n\n\n对于 LLM RL 中相对于参考策略的 KL 优化，GRPO 公式\n\n没有处理 KL 项的 off-policy 问题，这可以通过在多轮更新时重新计算 KL 项并添加重要性采样系数解决\n先将 KL 估计样本量应用于动作对数条件似然再求和，而非先求和得到概率再应用估计样本量，与 John Schulman “Approximating KL Divergence” 分析不符（对应导出的梯度也可能因此而错误）\n\n目前流行的 LLM RL 框架（TRL，OpenRLHF，verl）也没有避免上述问题，且存在其他问题：\n\n在计算 KL loss 项时默认不去除任何梯度，实际得到的梯度通常不是在优化 KL 散度\nKL loss 项的平均操作存在错误。\n\n本文基于序列决策过程（而非 bandit）建模分析了上述问题，并提供了正确的 KL loss / reward 项实现的数学推导与上述问题的修正思路。\n\n\n\n\n\n\nMar 9, 2025\n\n\n童雨轩\n\n44 min\n\n\n\n\nNo matching items"
+    "text": "RL\n\nSystems\n\nWIP\n\n\n\n\n\n\nJan 7, 2026\n\n20 min\n\n\n\n\n\n\n\n修正 GRPO 公式与流行 LLM RL 框架\n\n\n\nRL\n\n中文\n\n\n\n\n\n\nMar 9, 2025\n\n44 min\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#blogs",
+    "href": "index.html#blogs",
+    "title": "Blogs & Talks",
+    "section": "",
+    "text": "RL\n\nSystems\n\nWIP\n\n\n\n\n\n\nJan 7, 2026\n\n20 min\n\n\n\n\n\n\n\n修正 GRPO 公式与流行 LLM RL 框架\n\n\n\nRL\n\n中文\n\n\n\n\n\n\nMar 9, 2025\n\n44 min\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#talks",
+    "href": "index.html#talks",
+    "title": "Blogs & Talks",
+    "section": "Talks",
+    "text": "Talks\n\n  \n    \n      May 19, 2025\n      青稞社区 (Qingke AI)\n    \n    \n      verl 源码解读与 HybridFlow 编程范式讲解\n      Code walkthrough of verl and the HybridFlow programming paradigm.\n      \n        Slides\n        YouTube\n        Bilibili\n        Replay (H5)\n      \n    \n  \n\n  \n    \n      Apr 26, 2025\n      ICLR 2025 Expo\n    \n    \n      verl: Flexible and Efficient RL for LLMs\n      Expo talk panel on large-scale LLM RL with verl (with Qiying Yu and Haibin Lin).\n      \n        Slides\n        ICLR Expo"
   },
   {
     "objectID": "posts/pr-vs-cr/index.html",

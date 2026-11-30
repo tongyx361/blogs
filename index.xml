@@ -14,8 +14,6 @@
 <item>
   <title>Partial Rollout vs Consistent Rollout in LLM RL</title>
   <dc:creator>Yuxuan Tong</dc:creator>
-  <dc:creator>Yingru Li</dc:creator>
-  <dc:creator>Guangming Sheng</dc:creator>
   <link>https://tongyx361.github.io/blogs/posts/pr-vs-cr/</link>
   <description><![CDATA[ 
 
@@ -287,7 +285,7 @@
 
 <div id="quarto-appendix" class="default"><section id="acknowledgments" class="level1 appendix unnumbered"><h2 class="anchored quarto-appendix-heading">Acknowledgments</h2><div class="quarto-appendix-contents">
 
-<p>Thanks to Wang Zhang for helpful discussions.</p>
+<p>Thanks to Yingru Li, Guangming Sheng, and Wang Zhang for helpful discussions.</p>
 </div></section><section id="citation" class="level1 appendix unnumbered"><h2 class="anchored quarto-appendix-heading">Citation</h2><div class="quarto-appendix-contents">
 
 <p>BibTeX:</p>
@@ -298,7 +296,7 @@ background-color: null;
 font-style: inherit;">tong2026partialvsconsistent</span>,</span>
 <span id="cb1-2">  <span class="dt" style="color: #AD0000;
 background-color: null;
-font-style: inherit;">author</span> = {Yuxuan Tong and Yingru Li and Guangming Sheng},</span>
+font-style: inherit;">author</span> = {Yuxuan Tong},</span>
 <span id="cb1-3">  <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">title</span> = {{Partial Rollout vs Consistent Rollout in LLM RL}},</span>
@@ -358,27 +356,11 @@ Sheng, Guangming, Chi Zhang, Zilingfeng Ye, et al. 2025. <span>“HybridFlow: A 
 Yao, Zhewei, Reza Yazdani Aminabadi, Olatunji Ruwase, et al. 2023. <em>DeepSpeed-Chat: Easy, Fast and Affordable RLHF Training of ChatGPT-Like Models at All Scales</em>. <a href="https://arxiv.org/abs/2308.01320">https://arxiv.org/abs/2308.01320</a>.
 </div>
 </div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div> ]]></description>
-  <category>English 英文</category>
-  <category>Technical 技术</category>
+  <category>RL</category>
+  <category>Systems</category>
   <category>WIP</category>
   <guid>https://tongyx361.github.io/blogs/posts/pr-vs-cr/</guid>
   <pubDate>Wed, 07 Jan 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title></title>
-  <dc:creator>Yuxuan Tong (童雨轩)</dc:creator>
-  <link>https://tongyx361.github.io/blogs/posts/verl-intro/</link>
-  <description><![CDATA[ undefined ]]></description>
-  <guid>https://tongyx361.github.io/blogs/posts/verl-intro/</guid>
-  <pubDate>Mon, 30 Jun 2025 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title></title>
-  <dc:creator>Yuxuan Tong</dc:creator>
-  <link>https://tongyx361.github.io/blogs/posts/verl-tutorial/</link>
-  <description><![CDATA[ undefined ]]></description>
-  <guid>https://tongyx361.github.io/blogs/posts/verl-tutorial/</guid>
-  <pubDate>Tue, 22 Apr 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>重新思考 RL 中的 KL 梯度优化</title>
@@ -2434,8 +2416,8 @@ Stiennon, Nisan, Long Ouyang, Jeffrey Wu, et al. 2020. <span>“Learning to Summ
 Zhao, Heyang, Chenlu Ye, Wei Xiong, Quanquan Gu, and Tong Zhang. 2025. <em>Logarithmic Regret for Online KL-Regularized Reinforcement Learning</em>. <a href="https://arxiv.org/abs/2502.07460">https://arxiv.org/abs/2502.07460</a>.
 </div>
 </div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div> ]]></description>
-  <category>Chinese 中文</category>
-  <category>Technical 技术</category>
+  <category>RL</category>
+  <category>中文</category>
   <guid>https://tongyx361.github.io/blogs/posts/kl-rel-to-ref-in-rl-zh/</guid>
   <pubDate>Sun, 09 Mar 2025 00:00:00 GMT</pubDate>
 </item>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Minimalist YT monogram aligned with the site's navy / warm-cream / terracotta palette -->
+  <rect width="64" height="64" rx="14" fill="#002642"/>
+  <!-- Y -->
+  <path d="M10.5 18.5h5.8l5.6 11.6 5.6-11.6h5.8L24.6 35.4V46h-5.4V35.4L10.5 18.5z" fill="#fffbf2"/>
+  <!-- T -->
+  <path d="M35.8 18.5h17.4v4.7h-6.0V46h-5.4V23.2h-6.0v-4.7z" fill="#fffbf2"/>
+  <!-- Subtle terracotta accent dot -->
+  <circle cx="51.2" cy="43.5" r="2.7" fill="#d96e34"/>
+</svg>
